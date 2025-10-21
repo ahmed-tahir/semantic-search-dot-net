@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "semantic-search-dot-net", "semantic-search-dot-net\semantic-search-dot-net.csproj", "{BDCCDDCB-2D31-4D7F-99FE-71F5CF1E821B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BDCCDDCB-2D31-4D7F-99FE-71F5CF1E821B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDCCDDCB-2D31-4D7F-99FE-71F5CF1E821B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDCCDDCB-2D31-4D7F-99FE-71F5CF1E821B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDCCDDCB-2D31-4D7F-99FE-71F5CF1E821B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0108665B-CE02-4D34-9607-3C5652453CF5}
+	EndGlobalSection
+EndGlobal
